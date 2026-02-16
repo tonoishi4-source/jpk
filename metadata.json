@@ -1,0 +1,7 @@
+{
+  "name": "School Attendance System",
+  "description": "Modern attendance tracking system with face scan simulation",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
